@@ -1,16 +1,64 @@
-# React + Vite
+# SESI Treinamento
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Plataforma web desenvolvida para apresentar cursos e conteúdos de capacitação do SESI, oferecendo uma experiência de navegação intuitiva e uma área dedicada aos alunos.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O SESI Treinamento é um projeto de desenvolvimento front-end que apresenta uma plataforma de cursos, com página inicial, detalhes dos cursos e ambiente virtual de aprendizagem (AVA).
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Página inicial com apresentação da plataforma.
+- Navegação entre as páginas.
+- Página de detalhes dos cursos.
+- Área do aluno (AVA).
+- Exibição de módulos, aulas e progresso do curso.
+- Interface responsiva.
 
-## Expanding the ESLint configuration
+## Tecnologias utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- React Router DOM
+
+## Estrutura do projeto
+
+```text
+src/
+├── components/
+│   ├── Footer/
+│   └── Header/
+├── pages/
+│   ├── AVA/
+│   ├── DetalhesCursos/
+│   └── Home/
+├── styles/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+
+public/
+└── assets/
+    ├── fonts/
+    ├── icons/
+    ├── images/
+    └── logos/
+```
+
+## Como executar o projeto
+
+### Pré-requisitos
+
+- Node.js
+- npm
+
+### Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/nicolayneves7/SESI-T
