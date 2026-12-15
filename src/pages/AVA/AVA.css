@@ -1,0 +1,261 @@
+/* Todas as classes levam o prefixo "ava-" para não colidir com outras páginas */
+
+.ava {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+  background: var(--white);
+  color: var(--ink);
+}
+
+/* ---------- Barra lateral ---------- */
+
+.ava-side {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100vh;
+  overflow-y: auto;
+  background: var(--white);
+  border-right: 1px solid var(--line);
+}
+
+.ava-side__head {
+  background: #0b0b0b;
+  color: var(--white);
+}
+
+.ava-back {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  background: #1b1b1b;
+  color: var(--white);
+  line-height: 0;
+}
+
+.ava-back:hover {
+  background: #262626;
+}
+
+.ava-course {
+  padding: 18px 20px 24px;
+}
+
+.ava-course__label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 14px;
+}
+
+.ava-course h1 {
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+.ava-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ava-progress__track {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+.ava-progress__track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--white);
+  transition: width 0.3s;
+}
+
+.ava-progress__value {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ---------- Busca ---------- */
+
+.ava-search {
+  position: relative;
+  margin: 28px 20px 20px;
+}
+
+.ava-search input {
+  width: 100%;
+  height: 32px;
+  padding: 0 38px 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+}
+
+.ava-search input:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.ava-search svg {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* ---------- Módulos e aulas ---------- */
+
+.ava-module {
+  border-bottom: 1px solid var(--line);
+}
+
+.ava-module:first-child {
+  border-bottom: 0;
+}
+
+.ava-module__button {
+  display: block;
+  width: 100%;
+  padding: 12px 20px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.ava-module__button:hover {
+  background: #f6f6f6;
+}
+
+.ava-module:first-child .ava-module__button {
+  padding-top: 8px;
+}
+
+.ava-lessons {
+  padding: 4px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ava-module:first-child .ava-lessons {
+  border-bottom: 1px solid var(--line);
+}
+
+.ava-lesson {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 20px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+}
+
+.ava-lesson svg {
+  flex: none;
+}
+
+.ava-lesson:hover {
+  background: #f6f6f6;
+}
+
+.ava-lesson.is-current {
+  font-weight: 700;
+}
+
+.ava-module__button:focus-visible,
+.ava-lesson:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+
+/* ---------- Conteúdo ---------- */
+
+.ava-main {
+  min-width: 0;
+  padding: 32px 40px 96px;
+}
+
+.ava-lesson-content {
+  max-width: 922px;
+  margin: 0 auto;
+}
+
+.ava-banner {
+  display: block;
+  width: 100%;
+  aspect-ratio: 6 / 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  background: #b23a2a;
+  margin-bottom: 40px;
+}
+
+.ava-lesson-content section + section {
+  margin-top: 48px;
+}
+
+.ava-lesson-content h2 {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.ava-lesson-content p {
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.ava-lesson-content p + p {
+  margin-top: 28px;
+}
+
+/* ---------- Responsividade ---------- */
+
+@media (max-width: 900px) {
+  .ava {
+    grid-template-columns: 1fr;
+  }
+
+  .ava-side {
+    position: static;
+    height: auto;
+    max-height: none;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .ava-main {
+    padding: 24px 20px 64px;
+  }
+
+  .ava-lesson-content h2 {
+    font-size: 24px;
+  }
+
+  .ava-lesson-content p {
+    font-size: 17px;
+  }
+}

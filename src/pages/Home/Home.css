@@ -1,0 +1,472 @@
+/* ---------- Hero ---------- */
+
+.hero {
+  position: relative;
+  min-height: 692px;
+  padding-top: 85px;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(163, 32, 32, 0.95) 0%,
+      rgba(163, 32, 32, 0.8) 45%,
+      rgba(190, 20, 20, 0.7) 100%
+    ),
+    var(--hero-img) center right / cover no-repeat,
+    var(--red-700);
+}
+
+.hero__content {
+  padding-block: 64px;
+}
+
+.hero h1 {
+  font-size: clamp(44px, 7vw, 84px);
+  line-height: 1.03;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  max-width: 11ch;
+  margin-bottom: 28px;
+}
+
+.hero p {
+  font-size: 22px;
+  line-height: 1.4;
+  max-width: 540px;
+  margin-bottom: 36px;
+}
+
+/* ---------- Cursos ---------- */
+
+.courses {
+  padding: 80px 0 72px;
+}
+
+.courses h2,
+.impact h2 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.courses h2 {
+  margin-bottom: 56px;
+}
+
+.courses__track,
+.testimonials__track {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 8px;
+  overscroll-behavior-x: contain;
+}
+
+.courses__track::-webkit-scrollbar,
+.testimonials__track::-webkit-scrollbar {
+  display: none;
+}
+
+.course {
+  position: relative;
+  flex: 0 0 313px;
+  height: 452px;
+  scroll-snap-align: start;
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: var(--white);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(155, 0, 22, 0) 0%,
+      rgba(155, 0, 22, 0.55) 40%,
+      var(--red-800) 68%
+    ),
+    #7a1b1b;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.course__body {
+  padding: 28px;
+}
+
+.course h3 {
+  font-size: 28px;
+  line-height: 1.26;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.course p {
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.tag {
+  position: absolute;
+  top: 28px;
+  left: 28px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 7px 10px;
+  border-radius: 4px;
+
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.tag--math {
+  background: var(--tag-math-bg);
+}
+
+.tag--nature {
+  background: var(--tag-nature-bg);
+}
+
+.course-area-icon {
+  display: block;
+  width: 14px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.courses__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 36px;
+}
+
+/* ---------- Setas dos carrosséis ---------- */
+
+.arrows {
+  display: flex;
+  gap: 32px;
+}
+
+.arrows button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: none;
+  border: 0;
+  padding: 4px;
+  color: var(--ink);
+  line-height: 0;
+
+  transition: transform 0.15s;
+}
+
+.arrows button:hover {
+  transform: scale(1.1);
+}
+
+.arrows--right {
+  justify-content: flex-end;
+  margin-top: 48px;
+}
+
+.arrows--light button {
+  color: var(--white);
+}
+
+/* ---------- Impacto ---------- */
+
+.impact {
+  padding: 120px 0 100px;
+}
+
+.impact__grid {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: 108px;
+  align-items: start;
+}
+
+.impact__intro h2 {
+  font-size: 44px;
+  margin-bottom: 18px;
+}
+
+.impact__intro p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* ---------- Indicadores ---------- */
+
+.stats__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.stats__row dt {
+  font-size: 76px;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.stats__row dd {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ---------- Diferenciais ---------- */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.features__icon {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 26px;
+  border-radius: 6px;
+  background: #fde8e8;
+  color: var(--red-600);
+}
+
+.features__icon img {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.features h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.features p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ---------- Depoimentos ---------- */
+
+.testimonials {
+  background: var(--red-900);
+  color: var(--white);
+  padding: 64px 0 80px;
+}
+
+.eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.testimonials h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 36px;
+}
+
+.testimonial {
+  flex: 0 0 313px;
+  min-height: 450px;
+  scroll-snap-align: start;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+
+  padding: 28px;
+  border-radius: var(--radius);
+  background: var(--red-card);
+}
+
+.testimonial blockquote {
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+.testimonial strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.testimonial span {
+  display: block;
+  font-size: 17px;
+  margin-top: 4px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.stars {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.stars img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* ---------- CTA ---------- */
+
+.cta {
+  background: var(--red-900);
+  color: var(--white);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 72px 0;
+}
+
+.cta__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.cta h2 {
+  font-size: 48px;
+  line-height: 1.12;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cta p {
+  font-size: 22px;
+  line-height: 1.4;
+  margin-bottom: 36px;
+}
+
+.cta__video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 848 / 478;
+  border: 0;
+  border-radius: var(--radius);
+
+  background:
+    linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.25),
+      rgba(0, 0, 0, 0.05)
+    ),
+    var(--img) center / cover no-repeat,
+    #4a5b73;
+}
+
+.cta__play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+
+  width: 92px;
+  height: 92px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.88);
+  color: #111;
+
+  transition: transform 0.2s;
+}
+
+.cta__video:hover .cta__play {
+  transform: scale(1.06);
+}
+
+/* ---------- Responsividade ---------- */
+
+@media (max-width: 1100px) {
+  .impact__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .stats__row dt {
+    font-size: 56px;
+  }
+
+  .cta__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    min-height: 560px;
+  }
+
+  .hero p,
+  .cta p {
+    font-size: 18px;
+  }
+
+  .courses h2,
+  .testimonials h2,
+  .cta h2,
+  .impact__intro h2 {
+    font-size: 34px;
+  }
+
+  .stats__row {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 0;
+  }
+
+  .stats__row dt {
+    font-size: 44px;
+    line-height: 1.2;
+  }
+
+  .stats__row dd {
+    font-size: 18px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .course,
+  .testimonial {
+    flex-basis: 82%;
+  }
+
+  .courses__footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}

@@ -1,0 +1,73 @@
+/* ---------- Header ---------- */
+
+.header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  color: var(--white);
+  background: rgba(163, 32, 32, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+
+.header--solid {
+  background: var(--white);
+  color: var(--ink);
+  border-bottom-color: var(--line);
+}
+
+.header--solid .btn--outline {
+  border-color: #bdbdbd;
+}
+
+.header--solid .btn--outline:hover {
+  background: #f5f5f5;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 85px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav a:not(.btn):hover {
+  opacity: 0.75;
+}
+
+/* ---------- Responsividade ---------- */
+
+@media (max-width: 720px) {
+  .header__inner {
+    height: 72px;
+  }
+
+  .nav {
+    gap: 16px;
+    font-size: 15px;
+  }
+
+  .nav a:not(.btn) {
+    display: none;
+  }
+
+  .nav .btn {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .logo img {
+    height: 34px;
+    max-width: 170px;
+  }
+}
