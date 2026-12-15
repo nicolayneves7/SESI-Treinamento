@@ -1,4 +1,3 @@
-# SESI-Treinamento
 # SESI Treinamento
 
 Plataforma web de treinamento desenvolvida como projeto de interface para o SESI, com o objetivo de apresentar cursos e oferecer um ambiente virtual de aprendizagem para os alunos.
